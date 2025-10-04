@@ -23,6 +23,7 @@ nav{
     background-color: rgb(194, 141, 7);
     padding: 20px;
     margin: 20px;
+    position: sticky;
 }
 nav a{
     color: white;
